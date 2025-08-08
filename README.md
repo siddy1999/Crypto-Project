@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Comprehensive Crypto Database & Derivatives Market Research
 
 **Intern:** Siddhant K, UCLA Anderson MFE  
@@ -200,3 +201,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - UCLA Anderson School of Management
 - Yayati for project guidance
 - Open-source community for data science tools 
+=======
+# Crypto-Project
+>>>>>>> 28a136f77a8c51f0978b530c09641ddc6ab92254
